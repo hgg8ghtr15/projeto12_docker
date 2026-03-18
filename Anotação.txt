@@ -1,0 +1,42 @@
+###### Rodar build
+npm run build
+
+inicia com depois dp build
+npm start
+
+docker ps
+
+docker image ls
+
+docker build -t api .
+docker build -t api:v1 .
+
+docker run -p 3333:3333 api
+docker run -p 3333:3333 2f04831e2e19
+docker run -p 3333:3333 -d api
+docker run -p 3333:3333 -d api:v1
+
+docker pause api
+docker unpause api
+docker stop api
+docker start api
+
+docker logs api
+docker history api
+
+docker ps -a
+
+docker rm 2f04831e2e19
+docker rm -f 2f04831e2e19
+
+docker rm 2f04831e2e19
+
+docker exec -it 0b67385f5c18 //bin/sh
+touch teste.txt
+
+docker container inspect 0b67385f5c18
+docker volume create api-volume
+docker inspect api-volume
+docker volume ls
+docker volume rm api-volume
+docker container prune 
