@@ -40,3 +40,7 @@ docker inspect api-volume
 docker volume ls
 docker volume rm api-volume
 docker container prune 
+
+docker run --name db-postgres -e POSTGRESQL_USERNAME=postgres -e POSTGRESQL_PASSWORD=postgres -p 5432:5432 -d bitnami/postgresql:latest
+
+docker-compose up -d
